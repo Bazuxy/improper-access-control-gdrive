@@ -1,0 +1,13 @@
+gdrive_*.txt
+poc_*.txt
+poc_*.json
+*_checked.txt
+results_*.txt
+*.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.vscode/
